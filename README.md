@@ -1,6 +1,6 @@
 # 👋 Ivan (@magvanchik)
 
-### 🔗 [**magvanchik.ru**](https://magvanchik.ru/) — my website
+### 🔗 [**magvanchik.ru**](https://magvanchik.ru/)
 
 **Backend & Automation Developer** | High-Performance Data Processing | Network Tooling | DevOps  
 📚 **Student** at TPU (Tomsk Polytechnic University) — Software Engineering
